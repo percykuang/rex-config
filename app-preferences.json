@@ -1,0 +1,16 @@
+{
+  "Workspace.interfaceStyle": "useTheme",
+  "Workspace.lightThemeID": "alpine-milk",
+  "Workspace.darkThemeID": "merino-dark",
+  "Workspace.terminalFontName": "Input",
+  "Workspace.terminalFontPointSize": 14.0,
+  "Workspace.terminalCursorStyle": "block",
+  "Workspace.terminalCursorStyleForced": true,
+  "Workspace.terminalCursorBlinkUsesCustomInterval": false,
+  "Workspace.terminalCursorBlinkIntervalMilliseconds": 0,
+  "Workspace.tabStyle": "vertical",
+  "Workspace.tabIconTintMode": "off",
+  "Workspace.sidebarPosition": "left",
+  "Workspace.sidebarWidth": 185.0,
+  "Workspace.activityGrouping": "priority"
+}
